@@ -6,21 +6,46 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "init-env": "node scripts/init-env.mjs",
+    "push-env": "node scripts/push-env.mjs",
+    "verify": "tsx --env-file=.env.local scripts/verify-setup.ts",
+    "test:ingest": "tsx --conditions=react-server --env-file=.env.local scripts/test-ingest.ts",
+    "docs:generate": "tsx scripts/generate-sample-docs.ts",
+    "docs:load": "tsx --conditions=react-server --env-file=.env.local scripts/load-sample-docs.ts",
+    "test:chat": "tsx --conditions=react-server --env-file=.env.local scripts/test-chat.ts",
+    "test:try": "tsx --conditions=react-server --env-file=.env.local scripts/test-try.ts",
+    "test:admin": "tsx --conditions=react-server --env-file=.env.local scripts/test-admin.ts",
+    "test:cleanup": "tsx --conditions=react-server --env-file=.env.local scripts/test-cleanup.ts",
+    "test:api":"tsx --conditions=react-server --env-file=.env.local scripts/test-api.ts",
+    "test:api:global": "tsx --conditions=react-server --env-file=.env.local scripts/test-api.ts global",
+    "limits:reset": "tsx --env-file=.env.local scripts/reset-limits.ts",
+    "seed": "tsx --env-file=.env.local scripts/seed-tenant.ts",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.110",
+    "@ai-sdk/google": "^4.0.128",
+    "@supabase/supabase-js": "^2.119.2",
+    "ai": "^7.0.183",
     "next": "16.4.6",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1",
+    "unpdf": "^2.2.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
+    "@types/pdfkit": "^0.17.7",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "pdfkit": "^0.21.0",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }
