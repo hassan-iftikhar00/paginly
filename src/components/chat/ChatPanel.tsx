@@ -328,14 +328,9 @@ export function ChatPanel({
             ? `${remaining} ${remaining === 1 ? "message" : "messages"} left today`
             : `Answers only from ${docsWord}`}
         </span>
-        <a
-          href={config.poweredBy.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="shrink-0 font-medium text-ink underline-offset-2 hover:underline"
-        >
+        <span className="shrink-0 font-medium text-ink">
           Powered by {config.poweredBy.label}
-        </a>
+        </span>
       </footer>
     </div>
   );

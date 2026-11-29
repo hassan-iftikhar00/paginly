@@ -41,9 +41,9 @@ export default function TryPage() {
 
       <footer className="mx-auto w-full max-w-5xl px-5 pb-10 text-[13px] text-muted sm:px-8">
         {product.name} is a product by{" "}
-        <a href={product.poweredBy.url} target="_blank" rel="noopener noreferrer" className="font-medium text-ink underline-offset-2 hover:underline">
+        <span className="font-medium text-ink">
           {product.poweredBy.label}
-        </a>
+        </span>
         .
       </footer>
     </div>

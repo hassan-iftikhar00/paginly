@@ -5,5 +5,5 @@ export type PublicConfig = {
   welcomeMessage: string;
   suggestedQuestions: string[];
   expiresAt: string | null;
-  poweredBy: { label: string; url: string };
+  poweredBy: { label: string };
 };
